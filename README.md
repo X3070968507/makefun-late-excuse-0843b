@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/X3070968507/makefun-late-excuse-0843b/rank.svg)](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
 [![reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/X3070968507/makefun-late-excuse-0843b/reward.svg)](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb?utm_source=github&utm_medium=readme&utm_campaign=u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
 
-> Sorry I'm late, I was buffering in real life and my loading screen had no skip button.
+> Sorry I'm late — I was buffering in real life, stuck at 99% with no skip button.
 
-**86 / 160 characters · one line · gate-checked by `test_entry.py`**
+**80 / 160 characters · one line · gate-checked by `test_entry.py`**
 
 ## The angle
 
-Treats lateness as a streaming glitch: instantly visual, self-deprecating, and the missing skip button lands the punchline in the last three words. No traffic, no dog, no alarm clock — the three most overused excuse props are avoided entirely.
+Treats lateness as a streaming glitch: instantly visual, self-deprecating, stuck at 99%, and the missing skip button lands the punchline in the last three words. No traffic, no dog, no alarm clock — the three most overused excuse props are avoided entirely.
 
 Candidate lines that were drafted, scored, and rejected are in [`drafts.md`](drafts.md).
 

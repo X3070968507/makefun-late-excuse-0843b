@@ -11,8 +11,8 @@ Gate: one line, 1–160 characters. Candidates scored /10 for punch, freshness, 
 | 5 | I left on time, but my calendar and I are in a toxic relationship and today it chose violence. | 94 | 6/10 | Rejected — 'Chose violence' is a dated meme phrase. |
 | 6 | Sorry, I got stuck behind a slow walker who turned out to be my entire personality. | 83 | 6/10 | Rejected — Funny but confusing on first read. |
 
-## Winner (86 chars)
+## Winner (80 chars, revised)
 
-> Sorry I'm late, I was buffering in real life and my loading screen had no skip button.
+> Sorry I'm late — I was buffering in real life, stuck at 99% with no skip button.
 
-Shortest setup, clearest image, and a last-three-words punchline. 'Buffering in real life' is a phrase people will repeat, which is exactly what a one-liner bounty rewards.
+Revision note: tightened the original buffering line — 'stuck at 99%' is a more specific, instantly visual gag than 'my loading screen', and it lands the 'no skip button' punchline sooner. Shortest setup, clearest image; 'buffering in real life' is a phrase people will repeat, which is exactly what a one-liner bounty rewards.
